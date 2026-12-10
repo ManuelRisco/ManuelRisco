@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Manuel%20Fabrizzio%20Risco%20Gil&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%2C%20ERP%20%26%20SQL%20Server&descSize=16&descAlignY=58&descColor=a0c4ff" width="100%" alt="Banner de Manuel Fabrizzio Risco Gil"/>
+# Manuel Fabrizzio Risco Gil
+
+**Full Stack Developer · Backend · ERP & SQL Server**
 
 <p>
   <a href="https://linkedin.com/in/manuel-fabrizzio-risco-gil-ab5602342" target="_blank">
@@ -130,10 +132,10 @@ Aplicación web empresarial para registro, clasificación, versionado inmutable 
 <div align="center">
 
 <a href="https://github.com/ManuelRisco">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ManuelRisco&show_icons=true&hide_border=true&bg_color=00000000&title_color=4FC3F7&icon_color=4FC3F7&text_color=9CA3AF&rank_icon=github" alt="GitHub Stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=ManuelRisco&show_icons=true&hide_border=true&bg_color=00000000&title_color=4FC3F7&icon_color=4FC3F7&text_color=9CA3AF&rank_icon=github" alt="GitHub Stats"/>
 </a>
 <a href="https://github.com/ManuelRisco">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManuelRisco&layout=compact&hide_border=true&bg_color=00000000&title_color=4FC3F7&text_color=9CA3AF&langs_count=8" alt="Top Languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ManuelRisco&layout=compact&hide_border=true&bg_color=00000000&title_color=4FC3F7&text_color=9CA3AF&langs_count=8" alt="Top Languages"/>
 </a>
 
 </div>
@@ -151,9 +153,5 @@ Aplicación web empresarial para registro, clasificación, versionado inmutable 
 <a href="mailto:manuelfabrizzio.risco@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
