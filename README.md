@@ -102,7 +102,7 @@ Aplicación web empresarial para registro, clasificación, versionado inmutable 
 
 <div align="center">
 
-[https://img.shields.io/badge/Portafolio_Web-Próximamente-4FC3F7?style=for-the-badge&logo=googlechrome&logoColor=white]
+<img src="https://img.shields.io/badge/Portafolio_Web-Pr%C3%B3ximamente-4FC3F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio Web"/>
 
 *Actualmente en construcción.*
 
