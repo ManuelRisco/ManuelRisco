@@ -2,7 +2,7 @@
 
 # Manuel Fabrizzio Risco Gil
 
-**Full Stack Developer · Backend · ERP & SQL Server**
+**Full Stack Developer · Backend & SQL Server**
 
 <p>
   <a href="https://linkedin.com/in/manuel-fabrizzio-risco-gil-ab5602342" target="_blank">
