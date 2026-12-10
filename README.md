@@ -1,18 +1,18 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=200&amp;section=header&amp;text=Manuel%20Fabrizzio%20Risco%20Gil&amp;fontSize=38&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Full%20Stack%20Developer%20%7C%20Backend%2C%20ERP%20%26%20SQL%20Server&amp;descSize=16&amp;descAlignY=58&amp;descColor=a0c4ff&quot; width=&quot;100%&quot; alt=&quot;Banner de Manuel Fabrizzio Risco Gil&quot;/&gt;
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Manuel%20Fabrizzio%20Risco%20Gil&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%2C%20ERP%20%26%20SQL%20Server&descSize=16&descAlignY=58&descColor=a0c4ff" width="100%" alt="Banner de Manuel Fabrizzio Risco Gil"/>
 
-&lt;p&gt;
-  &lt;a href=&quot;https://linkedin.com/in/manuel-fabrizzio-risco-gil-ab5602342&quot; target=&quot;_blank&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&quot; alt=&quot;LinkedIn&quot;/&gt;
-  &lt;/a&gt;
-  &amp;nbsp;
-  &lt;a href=&quot;mailto:manuelfabrizzio.risco@gmail.com&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&quot; alt=&quot;Gmail&quot;/&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p>
+  <a href="https://linkedin.com/in/manuel-fabrizzio-risco-gil-ab5602342" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="mailto:manuelfabrizzio.risco@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
 
-&lt;/div&gt;
+</div>
 
 ---
 
@@ -34,52 +34,52 @@ disponible  : true
 ## 🧰 Stack Tecnológico
 
 **Backend & Lenguajes**
-&lt;p&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white&quot; alt=&quot;Java&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white&quot; alt=&quot;Spring Boot&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&amp;logo=springsecurity&amp;logoColor=white&quot; alt=&quot;Spring Security&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white&quot; alt=&quot;PHP&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white&quot; alt=&quot;Python&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white&quot; alt=&quot;TypeScript&quot;/&gt;
-&lt;/p&gt;
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+</p>
 
 **Frontend**
-&lt;p&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Angular-DD0031?style=flat-square&amp;logo=angular&amp;logoColor=white&quot; alt=&quot;Angular&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Angular_Material-3F51B5?style=flat-square&amp;logo=angular&amp;logoColor=white&quot; alt=&quot;Angular Material&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white&quot; alt=&quot;Tailwind CSS&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&amp;logo=chartdotjs&amp;logoColor=white&quot; alt=&quot;Chart.js&quot;/&gt;
-&lt;/p&gt;
+<p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"/>
+  <img src="https://img.shields.io/badge/Angular_Material-3F51B5?style=flat-square&logo=angular&logoColor=white" alt="Angular Material"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js"/>
+</p>
 
 **Bases de Datos & ERP**
-&lt;p&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white&quot; alt=&quot;SQL Server&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white&quot; alt=&quot;T-SQL&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/MariaDB-003545?style=flat-square&amp;logo=mariadb&amp;logoColor=white&quot; alt=&quot;MariaDB&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white&quot; alt=&quot;MySQL&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white&quot; alt=&quot;PostgreSQL&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/ERP-2F80ED?style=flat-square&amp;logo=sap&amp;logoColor=white&quot; alt=&quot;ERP&quot;/&gt;
-&lt;/p&gt;
+<p>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="T-SQL"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/ERP-2F80ED?style=flat-square&logo=sap&logoColor=white" alt="ERP"/>
+</p>
 
 **IA, Visión & Procesamiento Documental**
-&lt;p&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white&quot; alt=&quot;PyTorch&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white&quot; alt=&quot;OpenCV&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Tesseract_OCR-4285F4?style=flat-square&amp;logo=google&amp;logoColor=white&quot; alt=&quot;Tesseract OCR&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Apache_Tika-D22128?style=flat-square&amp;logo=apache&amp;logoColor=white&quot; alt=&quot;Apache Tika&quot;/&gt;
-&lt;/p&gt;
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Tesseract_OCR-4285F4?style=flat-square&logo=google&logoColor=white" alt="Tesseract OCR"/>
+  <img src="https://img.shields.io/badge/Apache_Tika-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache Tika"/>
+</p>
 
 **DevOps, Testing & Calidad**
-&lt;p&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white&quot; alt=&quot;Docker&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Gradle-02303A?style=flat-square&amp;logo=gradle&amp;logoColor=white&quot; alt=&quot;Gradle&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Maven-C71A36?style=flat-square&amp;logo=apachemaven&amp;logoColor=white&quot; alt=&quot;Maven&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white&quot; alt=&quot;Git&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Postman-FF6C37?style=flat-square&amp;logo=postman&amp;logoColor=white&quot; alt=&quot;Postman&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&amp;logo=junit5&amp;logoColor=white&quot; alt=&quot;JUnit 5&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&amp;logo=sonarqube&amp;logoColor=white&quot; alt=&quot;SonarQube&quot;/&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&amp;logo=vitest&amp;logoColor=white&quot; alt=&quot;Vitest&quot;/&gt;
-&lt;/p&gt;
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle"/>
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5"/>
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube"/>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
+</p>
 
 ---
 
@@ -106,18 +106,18 @@ Solución de **Visión por Computadora y Deep Learning** con arquitectura convol
 ## 💼 Experiencia Profesional
 
 ### 🏭 Tecnofilm S.A.C. — *Practicante de Ingeniería de Sistemas*
-&lt;sub&gt;Jul 2026 – Actualidad · Lima, Perú&lt;/sub&gt;
+<sub>Jul 2026 – Actualidad · Lima, Perú</sub>
 - Desarrollo y mantenimiento de aplicaciones web internas en **Angular** y **PHP** integradas al **ERP corporativo** (sistema de tickets, monitoreo y alertas automáticas de stock, reportes Excel y autenticación vinculada a permisos ERP).
 - Diseño de consultas, análisis de datos y creación de **Stored Procedures** en **Microsoft SQL Server** para automatizar procesos operativos.
 - Soporte técnico, capacitación a usuarios clave y resolución de incidencias sobre sistemas internos.
 
 ### 🏥 Kamary Médical S.A.C. — *Practicante de Asuntos Regulatorios*
-&lt;sub&gt;Jul 2025 – Ene 2026 · Lima, Perú&lt;/sub&gt;
+<sub>Jul 2025 – Ene 2026 · Lima, Perú</sub>
 - Gestión y actualización de bases de datos y registros regulatorios.
 - Automatización de plantillas y diseño de reportes técnicos estructurados.
 
 ### 🌐 ONG ZUMATE — *Practicante de Ingeniería de Sistemas*
-&lt;sub&gt;Sep 2024 – Dic 2024 · Lima, Perú&lt;/sub&gt;
+<sub>Sep 2024 – Dic 2024 · Lima, Perú</sub>
 - Desarrollo de página web institucional con **Angular** (frontend) y **PHP** (backend).
 - Modelado e implementación de base de datos relacional en **MySQL** y control de versiones con **Git**.
 
@@ -134,33 +134,33 @@ Solución de **Visión por Computadora y Deep Learning** con arquitectura convol
 
 ## 📊 Actividad en GitHub
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;a href=&quot;https://github.com/ManuelRisco&quot;&gt;
-  &lt;img height=&quot;165&quot; src=&quot;https://github-readme-stats.vercel.app/api?username=ManuelRisco&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=4FC3F7&amp;icon_color=4FC3F7&amp;text_color=9CA3AF&amp;rank_icon=github&quot; alt=&quot;GitHub Stats&quot;/&gt;
-&lt;/a&gt;
-&lt;a href=&quot;https://github.com/ManuelRisco&quot;&gt;
-  &lt;img height=&quot;165&quot; src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=ManuelRisco&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=4FC3F7&amp;text_color=9CA3AF&amp;langs_count=8&quot; alt=&quot;Top Languages&quot;/&gt;
-&lt;/a&gt;
+<a href="https://github.com/ManuelRisco">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ManuelRisco&show_icons=true&hide_border=true&bg_color=00000000&title_color=4FC3F7&icon_color=4FC3F7&text_color=9CA3AF&rank_icon=github" alt="GitHub Stats"/>
+</a>
+<a href="https://github.com/ManuelRisco">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManuelRisco&layout=compact&hide_border=true&bg_color=00000000&title_color=4FC3F7&text_color=9CA3AF&langs_count=8" alt="Top Languages"/>
+</a>
 
-&lt;/div&gt;
+</div>
 
 ---
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
 ### 📫 ¡Conectemos!
 
-&lt;a href=&quot;https://linkedin.com/in/manuel-fabrizzio-risco-gil-ab5602342&quot; target=&quot;_blank&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&quot; alt=&quot;LinkedIn&quot;/&gt;
-&lt;/a&gt;
-&amp;nbsp;
-&lt;a href=&quot;mailto:manuelfabrizzio.risco@gmail.com&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&quot; alt=&quot;Email&quot;/&gt;
-&lt;/a&gt;
+<a href="https://linkedin.com/in/manuel-fabrizzio-risco-gil-ab5602342" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:manuelfabrizzio.risco@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
 <br/><br/>
 
-&lt;img src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=110&amp;section=footer&quot; width=&quot;100%&quot; alt=&quot;Footer&quot;/&gt;
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt="Footer"/>
 
-&lt;/div&gt;
+</div>
