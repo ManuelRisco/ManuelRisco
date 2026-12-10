@@ -83,7 +83,7 @@ disponible  : true
 
 ---
 
-## 🚀 Proyectos Estrella
+## 🚀 Proyectos
 
 ### 📂 [Sistema de Gestión Documental Corporativo](https://github.com/ManuelRisco/sistema-gestion-documental)
 Aplicación web empresarial para registro, clasificación, versionado inmutable y búsqueda de documentos internos. Implementa extracción de texto y **OCR asíncrono en español** (`PDFBox`, `Tess4J/Tesseract`, `Apache Tika`), detección de duplicados por `SHA-256`, índices `FULLTEXT` en MariaDB, control de acceso granular por rol/departamento/confidencialidad, protección CSRF y módulo de auditoría.
