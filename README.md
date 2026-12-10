@@ -98,6 +98,18 @@ Aplicación web empresarial para registro, clasificación, versionado inmutable 
 
 ---
 
+## 🌐 Mi Portafolio *(Próximamente)*
+
+<div align="center">
+
+[https://img.shields.io/badge/Portafolio_Web-Próximamente-4FC3F7?style=for-the-badge&logo=googlechrome&logoColor=white]
+
+*Actualmente en construcción.*
+
+</div>
+
+---
+
 ## 💼 Experiencia Profesional
 
 ### 🏭 Tecnofilm S.A.C. — *Practicante de Ingeniería de Sistemas*
