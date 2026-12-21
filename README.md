@@ -80,19 +80,19 @@ disponible  : true
 
 ## 🚀 Proyectos
 
-### [Eco Pizza - Plataforma E-commerce & Gestión Comercial](https://github.com/ManuelRisco/ECO_PIZZA)
+### 🍕 [Eco Pizza - Plataforma E-commerce & Gestión Comercial](https://github.com/ManuelRisco/ECO_PIZZA)
 Plataforma web Full Stack para operación de restaurante y ventas online. Incluye autenticación **JWT + Google OAuth2**, recuperación por OTP, control de inventario y costos, emisión y anulación de comprobantes electrónicos (**boletas, facturas y notas de crédito**), caché, notificaciones por correo y suite de pruebas con **Testcontainers, JUnit 5, JaCoCo y SonarQube**.
 > **Stack:** `Java 21` · `Spring Boot 4` · `Gradle` · `Angular 20` · `SQL Server` · `Docker` · `Nginx`
 
-### [Sistema de Notificaciones de Stock - Tecnofilm](https://github.com/ManuelRisco/sistema-notificaciones)
+### 🛎️ [Sistema de Notificaciones de Stock - Tecnofilm](https://github.com/ManuelRisco/sistema-notificaciones)
 Aplicación web y proceso CLI programable conectado al ERP corporativo en **SQL Server** para monitorear stock mínimo por almacén, categoría y grupos consolidados. Envía alertas automáticas por correo (`PHPMailer`) con control de banderas y bloqueo de concurrencia (`flock`) para evitar duplicados, incluye tablero con permisos del ERP y exporta reportes detallados en `.xlsx` (`PhpSpreadsheet`).
 > **Stack:** `PHP 8.2` · `SQL Server (sqlsrv)` · `JavaScript` · `PHPMailer` · `PhpSpreadsheet` · `Apache`
 
-### [Reconocimiento de Emociones Faciales con CNN](https://github.com/ManuelRisco/proyecto_emociones)
+### 🧠 [Reconocimiento de Emociones Faciales con CNN](https://github.com/ManuelRisco/proyecto_emociones)
 Solución de **Visión por Computadora y Deep Learning** con arquitectura convolucional personalizada (`EmotionCNN`) para clasificar 7 emociones faciales en imágenes y video en tiempo real, orientada a analizar indicadores de atención y fatiga en aulas universitarias con entrenamiento acelerado en GPU (**CUDA + AMP**).
 > **Stack:** `Python` · `PyTorch` · `CUDA` · `OpenCV` · `Deep Learning`
 
-### [Sistema de Gestión Documental](https://github.com/ManuelRisco/sistema-gestion-documental)
+### 📄 [Sistema de Gestión Documental](https://github.com/ManuelRisco/sistema-gestion-documental)
 Aplicación web para registro, clasificación, versionado inmutable y búsqueda de documentos internos. Implementa extracción de texto y **OCR asíncrono en español** (`PDFBox`, `Tess4J/Tesseract`, `Apache Tika`), detección de duplicados por `SHA-256`, índices `FULLTEXT` en MariaDB, control de acceso granular por rol/departamento/confidencialidad, protección CSRF y módulo de auditoría.
 > **Stack:** `Java 25` · `Spring Boot 4` · `Spring Security` · `Angular 21` · `Angular Material` · `MariaDB` · `Tesseract OCR` · `Vitest`
 
