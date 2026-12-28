@@ -112,7 +112,7 @@ Aplicación web para registro, clasificación, versionado inmutable y búsqueda 
 
 ## 💼 Experiencia Profesional
 
-### 🏭 Tecnofilm S.A.C. — *Practicante de Ingeniería de Sistemas*
+### 🏭 Tecnofilm S.A.C. — *Practicante de Sistemas*
 <sub>Jul 2026 – Actualidad · Lima, Perú</sub>
 - Desarrollo y mantenimiento de aplicaciones web internas en **Angular** y **PHP** integradas al **ERP corporativo** (sistema de tickets, monitoreo y alertas automáticas de stock, reportes Excel y autenticación vinculada a permisos ERP).
 - Diseño de consultas, análisis de datos y creación de **Stored Procedures** en **Microsoft SQL Server** para automatizar procesos operativos.
@@ -123,7 +123,7 @@ Aplicación web para registro, clasificación, versionado inmutable y búsqueda 
 - Gestión y actualización de bases de datos y registros regulatorios.
 - Automatización de plantillas y diseño de reportes técnicos estructurados.
 
-### 🌐 ONG ZUMATE — *Practicante de Ingeniería de Sistemas*
+### 🌐 ONG ZUMATE — *Practicante de Sistemas*
 <sub>Sep 2024 – Dic 2024 · Lima, Perú</sub>
 - Desarrollo de página web institucional con **Angular** (frontend) y **PHP** (backend).
 - Modelado e implementación de base de datos relacional en **MySQL** y control de versiones con **Git**.
